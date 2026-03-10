@@ -17,6 +17,8 @@ pip install -r requirements.txt
 ```
 
 ### 3. Initialize the database
+its not needed but useful to clean database after test
+
 ```bash
 python - << 'EOF'
 from app.db import init_db
