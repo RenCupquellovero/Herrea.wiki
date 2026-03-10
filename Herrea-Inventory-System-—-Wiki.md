@@ -1,5 +1,3 @@
-# Herrea Inventory System — Wiki
-
 Welcome to the official documentation for Herrea.
 
 Herrea is a team-based inventory management platform with:
