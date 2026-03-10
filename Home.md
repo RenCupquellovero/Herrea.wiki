@@ -1,3 +1,5 @@
+# This wiki is based off a local commit that isn't still pushed to Github, please be patient as we fix the commit and push it
+
 Welcome to the official documentation for Herrea.
 
 Herrea is a team-based inventory management platform with:
